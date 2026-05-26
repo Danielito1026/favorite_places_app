@@ -1,0 +1,4 @@
+enum FormType {
+  newRecord,
+  editRecord
+}
